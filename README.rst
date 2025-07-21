@@ -1,1 +1,0 @@
-docs/source/quickstart/index.rst
